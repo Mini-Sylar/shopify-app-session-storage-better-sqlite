@@ -1,5 +1,5 @@
 packages:
   - "."
 allowBuilds:
-  better-sqlite3: true
+  better-sqlite3: false # ships prebuilt binaries
   esbuild: true
